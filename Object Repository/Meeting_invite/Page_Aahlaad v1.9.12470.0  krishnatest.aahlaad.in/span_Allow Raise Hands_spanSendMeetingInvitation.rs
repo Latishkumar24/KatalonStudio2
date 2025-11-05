@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_Allow Raise Hands_spanSendMeetingInvitation</name>
+   <tag></tag>
+   <elementGuidId>719a32bb-c9a6-432c-96c2-a72c2acaaee2</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#spanSendMeetingInvitation</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//span[@id='spanSendMeetingInvitation']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;Send Invitation&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>ce7e1163-a5d4-4b82-916c-ebeaa9d110a4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>spanSendMeetingInvitation</value>
+      <webElementGuid>663d9c60-7a74-463f-9681-5ab60cb5ea27</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>title</name>
+      <type>Main</type>
+      <value>Send Invitation</value>
+      <webElementGuid>152fd506-7083-42d8-985b-3015727d6cb6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Send Invitation</value>
+      <webElementGuid>0c2e77f6-be0a-4ba5-8bd9-dc8bab72836b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;spanSendMeetingInvitation&quot;)</value>
+      <webElementGuid>5c84029b-bae1-4092-98ca-3f5f8228ea7e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>ref_element</name>
+      <type>Main</type>
+      <value>Object Repository/Meeting_invite/Page_Aahlaad v1.9.12470.0  krishnatest.aahlaad.in/iframe_Click here to reload_frameDefault</value>
+      <webElementGuid>23fbc4f4-bf3a-49ae-b8b1-5dfc4531e37c</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//span[@id='spanSendMeetingInvitation']</value>
+      <webElementGuid>f61e01e5-d029-499e-8339-d4af47d69157</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='divMeetingInvitePopUp']/span</value>
+      <webElementGuid>753250fe-131b-4cc7-8709-a3e07dd926d2</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Allow Attachments'])[1]/following::span[1]</value>
+      <webElementGuid>f2134757-29f6-4411-97c9-751a7205d4ab</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='All User(s)'])[1]/preceding::span[1]</value>
+      <webElementGuid>041e079b-1299-4037-9e1a-0c517f41f782</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Search by relavance'])[1]/preceding::span[1]</value>
+      <webElementGuid>a233507c-81bd-4f93-90c4-f87d7d71d838</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Send Invitation']/parent::*</value>
+      <webElementGuid>79c979b6-1752-4362-93a0-9374e9fae5c3</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[26]/div[2]/div/div/span</value>
+      <webElementGuid>d062b327-4868-49d0-b25f-c668b0e8c9e7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[@id = 'spanSendMeetingInvitation' and @title = 'Send Invitation' and (text() = 'Send Invitation' or . = 'Send Invitation')]</value>
+      <webElementGuid>c1a491fd-07c9-4a8d-a4f1-93970e97c213</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

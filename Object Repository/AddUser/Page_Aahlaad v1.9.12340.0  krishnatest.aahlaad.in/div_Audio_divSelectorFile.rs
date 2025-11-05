@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_Audio_divSelectorFile</name>
+   <tag></tag>
+   <elementGuidId>a76d230b-1187-4fb2-8107-589307978d4b</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='divSelectorURL']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#divSelectorFile</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:attr=[title=&quot;Browse files&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>6b62ac7f-73a8-4b52-aec9-8e9aebda373b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>divSelectorFile</value>
+      <webElementGuid>7dd7cdd9-49ef-4d15-ae7e-143d6d14a98f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>title</name>
+      <type>Main</type>
+      <value>Browse files</value>
+      <webElementGuid>de173c81-546c-4e16-a240-7933e6558844</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                    
+                    Browse
+                    </value>
+      <webElementGuid>e56169f0-2bfc-459c-a53e-27dcfec36dbe</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;divSelectorFile&quot;)</value>
+      <webElementGuid>1cd8a31c-5bf4-486f-b51b-9f7ed3a565b3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>ref_element</name>
+      <type>Main</type>
+      <value>Object Repository/AddUser/Page_Aahlaad v1.9.12340.0  krishnatest.aahlaad.in/iframe_Click here to reload_frameDefault (1)</value>
+      <webElementGuid>666c553d-164d-42f3-bb6f-cebefff0af76</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//div[@id='divSelectorFile']</value>
+      <webElementGuid>3fd46cb0-33c8-4b19-a9eb-1aef170e712e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='divSelector']/div[4]</value>
+      <webElementGuid>18989b70-6398-4075-8152-9cc668d9bd9a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Audio'])[2]/following::div[1]</value>
+      <webElementGuid>f6e4cc7f-f6a5-450e-a22d-58ace8510d87</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Video'])[2]/following::div[2]</value>
+      <webElementGuid>2ac3db68-8f74-40ad-9d7f-08cfd29a036a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='URL'])[2]/preceding::div[1]</value>
+      <webElementGuid>14806c42-da85-4f06-9d09-86a854849938</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[26]/div/div/div/div[2]/div[4]</value>
+      <webElementGuid>2753b3c9-5e85-4880-af31-35371c9fd4cb</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[@id = 'divSelectorFile' and @title = 'Browse files' and (text() = '
+                    
+                    Browse
+                    ' or . = '
+                    
+                    Browse
+                    ')]</value>
+      <webElementGuid>8f3827c2-5e17-4f54-8228-b118c77e2e5d</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

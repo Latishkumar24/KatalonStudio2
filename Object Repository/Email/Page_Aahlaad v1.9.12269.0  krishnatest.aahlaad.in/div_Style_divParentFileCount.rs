@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_Style_divParentFileCount</name>
+   <tag></tag>
+   <elementGuidId>c58edde1-fde3-490b-887a-a4200fbeedb3</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#divParentFileCount</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='divParentFileCount']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;Attachments 1 File(s)&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>4acd6cd6-3a0d-4ca0-949b-f212077ee849</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>divParentFileCount</value>
+      <webElementGuid>49bce219-d7ea-4af4-bc64-5c72e0576f8f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>contenteditable</name>
+      <type>Main</type>
+      <value>false</value>
+      <webElementGuid>2a2fe363-cffb-47ab-ad5a-8170d183b7c3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+		      Attachments
+		      1 File(s)
+		    </value>
+      <webElementGuid>607e177e-594e-4dc9-a307-7e4589589c73</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;divParentFileCount&quot;)</value>
+      <webElementGuid>6e1e06a6-1fa0-43b5-ad74-457e40750377</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>ref_element</name>
+      <type>Main</type>
+      <value>Object Repository/Email/Page_Aahlaad v1.9.12269.0  krishnatest.aahlaad.in/iframe_Click here to reload_frameDefault</value>
+      <webElementGuid>91e89bd2-b9ae-46d8-9253-4fae2614ed22</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//div[@id='divParentFileCount']</value>
+      <webElementGuid>b5122353-3560-4449-9366-8954a4705228</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='divEmailContainer']/div[3]/div</value>
+      <webElementGuid>e674ecf0-2c3b-4282-9f5d-427257bd39ed</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Style'])[2]/following::div[35]</value>
+      <webElementGuid>e933b7f9-1a9f-4aef-a8ef-32789c7abc42</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Font'])[2]/following::div[40]</value>
+      <webElementGuid>166891fb-ea4a-4226-9ba9-ed41d2596361</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Fault lights.jpg (15 KB)'])[1]/preceding::div[2]</value>
+      <webElementGuid>a6b19ec7-5f55-4b52-ad72-ead601b2fcff</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div/div/div[3]/div[3]/div</value>
+      <webElementGuid>8d7be05b-fb0a-4578-8ce8-8684c71f864c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[@id = 'divParentFileCount' and (text() = '
+		      Attachments
+		      1 File(s)
+		    ' or . = '
+		      Attachments
+		      1 File(s)
+		    ')]</value>
+      <webElementGuid>53cfa7f4-1505-4048-a146-d5e54306b42b</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

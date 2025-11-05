@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_Select All_imgSearchDoneInvite</name>
+   <tag></tag>
+   <elementGuidId>9bb0bfb4-fbe0-4f82-9f3d-4801d6aaf717</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//span[@id='imgSearchDoneInvite']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#imgSearchDoneInvite</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;✓ Done (3)&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>2f2ca410-52ed-499a-8405-69d2d5686b94</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>imgSearchDoneInvite</value>
+      <webElementGuid>568cb839-d6d2-46d8-9278-5ff6bbd69dac</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>✓ Done (3)</value>
+      <webElementGuid>1391bf78-49f4-45ae-8fee-121ae19d75ce</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;imgSearchDoneInvite&quot;)</value>
+      <webElementGuid>227115fa-0003-4479-b9df-387a8d082d8f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>ref_element</name>
+      <type>Main</type>
+      <value>Object Repository/AddUser/Page_Aahlaad v1.9.12340.0  krishnatest.aahlaad.in/iframe_Click here to reload_frameDefault (1)</value>
+      <webElementGuid>609885f5-aa10-447a-9f3a-5fbba30d2861</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//span[@id='imgSearchDoneInvite']</value>
+      <webElementGuid>d63e5b6b-3433-486a-87e7-899ea3b88c57</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='divSearchSelect']/span</value>
+      <webElementGuid>cf5969cb-1cf5-475c-926d-a5fb3e514743</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Select All'])[2]/following::span[1]</value>
+      <webElementGuid>fb1ea707-d17d-4aa8-947b-7e744a185be6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='AutoUser3'])[2]/preceding::span[1]</value>
+      <webElementGuid>a4a6cff7-0d04-4cf9-a1a0-17219870dcd2</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='AutoUser2'])[2]/preceding::span[3]</value>
+      <webElementGuid>98928e8d-e9c9-4e88-8ad6-18fea26e5c9f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='✓ Done (3)']/parent::*</value>
+      <webElementGuid>bbb5897f-5ed5-46f5-97f4-e656c477fa8e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div/div[4]/span</value>
+      <webElementGuid>1600930b-5952-4a3a-bd30-7c45a0e35fc7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[@id = 'imgSearchDoneInvite' and (text() = '✓ Done (3)' or . = '✓ Done (3)')]</value>
+      <webElementGuid>939b5f0b-b056-417a-8fb6-e6e3fe54fd92</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_Krishna_divHeaderLeftSubMenuOptionsNewGroup</name>
+   <tag></tag>
+   <elementGuidId>ddcac489-27b0-43b7-a243-da978fb6ff23</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='divHeaderLeftSubMenuOptionsNewGroup']&#xd;
+</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#divHeaderLeftSubMenuOptionsNewGroup</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>#divHeaderLeftSubMenuOptionsNewGroup</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>51e94262-e16c-4c42-a4f5-7b0f56177ac6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>divHeaderLeftSubMenuOptionsNewGroup</value>
+      <webElementGuid>61edbe74-fa9a-4bab-9ce3-892d84511e7c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-lang</name>
+      <type>Main</type>
+      <value>divNewGroup</value>
+      <webElementGuid>e04c4f6d-9340-4a99-bcb0-4e84b0bf6e58</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                              New Group
+                          </value>
+      <webElementGuid>6fcd0f4c-e46c-4ad8-9643-c91f62076680</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;divHeaderLeftSubMenuOptionsNewGroup&quot;)</value>
+      <webElementGuid>89005395-468d-4ca3-9a49-2c256e7419e8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>ref_element</name>
+      <type>Main</type>
+      <value>Object Repository/AddUser/Page_Aahlaad v1.9.12340.0  krishnatest.aahlaad.in/iframe_Click here to reload_frameDefault (1)</value>
+      <webElementGuid>ce52abfc-83fb-4895-ba12-ab14cd2ee8b7</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//div[@id='divHeaderLeftSubMenuOptionsNewGroup']</value>
+      <webElementGuid>c6fce09d-ca35-4cbd-b09e-b13d401169a2</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='divHeaderLeftSubMenuOptions']/div</value>
+      <webElementGuid>e8bdb9ef-0c69-4e36-bc18-706d67114845</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Krishna'])[1]/following::div[6]</value>
+      <webElementGuid>eb84f4d9-7b99-4289-8b66-fd65ca7d395b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Share'])[1]/following::div[10]</value>
+      <webElementGuid>a54eaf2f-0748-4e5f-98f9-889b02aec40d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='New Group']/parent::*</value>
+      <webElementGuid>6c22fb66-9952-46ce-8bd9-38929111c7bd</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[6]/div/div[2]/div/div/div</value>
+      <webElementGuid>6c3c877c-373e-4933-8d7d-30efab503eec</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[@id = 'divHeaderLeftSubMenuOptionsNewGroup' and (text() = '
+                              New Group
+                          ' or . = '
+                              New Group
+                          ')]</value>
+      <webElementGuid>b0631db2-e3f3-402c-abe8-4a1da7654449</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
